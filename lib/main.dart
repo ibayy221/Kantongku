@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'pages/laporan_hutang_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -113,9 +114,14 @@ class _MyHomePageState extends State<MyHomePage> {
         ),
       ),
       floatingActionButton: FloatingActionButton(
-        onPressed: _incrementCounter,
-        tooltip: 'Increment',
-        child: const Icon(Icons.add),
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (context) => const LaporanHutangPage()),
+          );
+        },
+        tooltip: 'Laporan Hutang',
+        child: const Icon(Icons.receipt),
       ), // This trailing comma makes auto-formatting nicer for build methods.
     );
   }
